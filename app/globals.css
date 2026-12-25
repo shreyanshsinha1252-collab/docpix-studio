@@ -1,0 +1,57 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --studio-bg: 247 248 250;
+  --studio-surface: 255 255 255;
+  --studio-elevated: 241 245 249;
+  --studio-border: 228 231 236;
+  --studio-ink: 16 24 40;
+  --studio-muted: 71 84 103;
+  color-scheme: light;
+}
+
+html.dark {
+  --studio-bg: 11 15 25;
+  --studio-surface: 17 24 39;
+  --studio-elevated: 30 41 59;
+  --studio-border: 51 65 85;
+  --studio-ink: 248 250 252;
+  --studio-muted: 148 163 184;
+  color-scheme: dark;
+}
+
+@layer base {
+  html,
+  body {
+    background-color: rgb(var(--studio-bg));
+    color: rgb(var(--studio-ink));
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.checkerboard-bg {
+  background-color: #ffffff;
+  background-image:
+    linear-gradient(45deg, #f1f5f9 25%, transparent 25%),
+    linear-gradient(-45deg, #f1f5f9 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #f1f5f9 75%),
+    linear-gradient(-45deg, transparent 75%, #f1f5f9 75%);
+  background-size: 16px 16px;
+  background-position:
+    0 0,
+    0 8px,
+    8px -8px,
+    -8px 0;
+}
+
+html.dark .checkerboard-bg {
+  background-color: #0f172a;
+  background-image:
+    linear-gradient(45deg, #1e293b 25%, transparent 25%),
+    linear-gradient(-45deg, #1e293b 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #1e293b 75%),
+    linear-gradient(-45deg, transparent 75%, #1e293b 75%);
+}
