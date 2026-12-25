@@ -1,0 +1,40 @@
+{
+  "name": "docpix-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Free, privacy-first, 100% client-side image and PDF toolkit built with Next.js App Router.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "postinstall": "node scripts/copy-pdf-worker.mjs"
+  },
+  "dependencies": {
+    "@imgly/background-removal": "1.7.0",
+    "docx": "^9.21.0",
+    "jspdf": "4.2.1",
+    "jszip": "3.10.2",
+    "lucide-react": "^1.96.0",
+    "next": "15.5.31",
+    "onnxruntime-web": "1.21.0",
+    "pdf-lib": "1.17.1",
+    "pdfjs-dist": "4.10.38",
+    "pptxgenjs": "^4.0.1",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.1",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "autoprefixer": "^10.4.21",
+    "eslint": "^9.26.0",
+    "eslint-config-next": "15.5.31",
+    "postcss": "^8.5.3",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.8.3"
+  }
+}
